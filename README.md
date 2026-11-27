@@ -10,7 +10,7 @@ A practical guide to getting IPTV working on the devices most people already own
 - [Player apps](#player-apps)
 - [Getting the TV guide working](#getting-the-tv-guide-working)
 - [Fixing buffering](#fixing-buffering)
-- [Country notes](#country-notes)
+- [Country guides](#country-guides)
 
 ## What IPTV is
 
@@ -62,16 +62,16 @@ The technology itself is legal and used by mainstream TV companies. Whether a pa
 6. Try a backup feed of the same channel.
 7. Test on mobile data for a few minutes to rule out your internet provider.
 
-## Country notes
+## Country guides
 
-Channel line-ups, sports rights and typical setups differ a lot between countries. These guides go into the local details:
+Channel line-ups, sports rights and typical setups differ a lot between countries. Each of these short guides covers one market:
 
-- **USA and Canada**: [IPTV for sports in the US and Canada](https://castgrip.com/iptv-for-sports/)
-- **United Kingdom**: [IPTV not working? UK troubleshooting guide](https://iptvukshop.com/iptv-not-working/)
-- **Netherlands**: [Beste IPTV box in Nederland](https://kastjeiptv.nl/beste-iptv-box-nederland/) and [IPTV installatie: wat heb je nodig](https://hakunatvhd.nl/iptv-installatie/)
-- **Germany**: [IPTV für Einsteiger](https://iptvabo24.de/iptv-fuer-einsteiger/) and [IPTV ruckelt? Lösungen](https://hakunatvhd.de/iptv-ruckelt/)
-- **Sweden**: [Sport på TV idag](https://sportiptvse.com/sport-tv-idag/) and [Bästa IPTV-appen](https://bastaiptvnu.com/basta-iptv-appen/)
-- **Norway**: [Norsk TV i utlandet](https://norskeiptv.com/norsk-tv-i-utlandet/)
+- **USA and Canada**: [Cord-cutting checklist](guides/cord-cutting-checklist-us-canada.md)
+- **United Kingdom**: [IPTV on Samsung and LG TVs](guides/iptv-samsung-lg-tv-uk.md)
+- **Netherlands**: [Wi-Fi tips for Dutch apartments](guides/wifi-tips-iptv-dutch-apartments.md) and [Arabic and Moroccan TV](guides/arabic-moroccan-tv-netherlands.md)
+- **Germany**: [Choosing TV after the Nebenkostenprivileg](guides/tv-after-nebenkostenprivileg-germany.md) and [IPTV on Apple TV](guides/iptv-apple-tv-germany.md)
+- **Sweden**: [Following Allsvenskan and SHL](guides/allsvenskan-shl-streaming-sweden.md) and [IPTV on a Samsung TV](guides/iptv-samsung-tv-sweden.md)
+- **Norway**: [IPTV on Android TV](guides/iptv-android-tv-norway.md)
 
 ## Contributing
 
